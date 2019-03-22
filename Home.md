@@ -1,7 +1,8 @@
 >DogTcc 是一个高并发，高吞吐量的分布式事务框架
 
 # Getting Started
-* [Getting Started with DogTcc](https://github.com/sunpengChina/dog/wiki/Getting-Started-with-DogTcc)
+* [What is DogTcc?](https://github.com/sunpengChina/dog/wiki/What-is-DogTcc)
+* [Quickstart](https://github.com/sunpengChina/dog/wiki/Quickstart)
 # DogTcc Concept
 * [DogTcc Concept](https://github.com/sunpengChina/dog/wiki/DogTcc-Concept)
 * [DogTcc architecture](https://github.com/sunpengChina/dog/wiki/DogTcc-architecture)
