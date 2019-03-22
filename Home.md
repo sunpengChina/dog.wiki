@@ -4,11 +4,11 @@
 * [Getting Started with DogTcc](https://github.com/sunpengChina/dog/wiki/Getting-Started-with-DogTcc)
 # DogTcc Concept
 * [DogTcc Concept](https://github.com/sunpengChina/dog/wiki/DogTcc-Concept)
-* [DogTcc architecture](https://github.com/sunpengChina/dog/wiki/Getting-Started)
+* [DogTcc architecture](https://github.com/sunpengChina/dog/wiki/DogTcc-architecture)
 # Getting Involved
-* [Structure of the code](https://github.com/sunpengChina/dog/wiki/Getting-Started)
+* [Structure of the code](https://github.com/sunpengChina/dog/wiki/Structure-of-the-code)
 # Performance and Feature
-* [Performance testing](https://github.com/sunpengChina/dog/wiki/Getting-Started)
-* [Feature](https://github.com/sunpengChina/dog/wiki/Getting-Started)
+* [Performance testing](https://github.com/sunpengChina/dog/wiki/Performance-testing)
+* [Feature](https://github.com/sunpengChina/dog/wiki/Feature)
 # About Us
-* [about us](https://github.com/sunpengChina/dog/wiki/Getting-Started)
+* [about us](https://github.com/sunpengChina/dog/wiki/about-us)
