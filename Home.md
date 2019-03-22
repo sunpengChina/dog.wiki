@@ -4,7 +4,7 @@
 * [What is DogTcc ?](https://github.com/sunpengChina/dog/wiki/What-is-DogTcc)
 * [Quickstart](https://github.com/sunpengChina/dog/wiki/Quickstart)
 # DogTcc Concept
-* [Traditional Tcc and fault](https://github.com/sunpengChina/dog/wiki/DogTcc-Concept)
+* [Traditional Tcc and Design defect](https://github.com/sunpengChina/dog/wiki/DogTcc-Concept)
 * [DogTcc architecture](https://github.com/sunpengChina/dog/wiki/DogTcc-architecture)
 # Getting Involved
 * [How to use ?](https://github.com/sunpengChina/dog/wiki/How-to-use)
