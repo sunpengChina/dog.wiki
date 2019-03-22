@@ -10,7 +10,11 @@
 * 在DogTcc中,Call称为一个回滚单元,为一个需要被回滚的具体方法。
 * 每个子服务可有多个回滚单元，也可以没有。
 4. Try
-*  在DogTcc中，Tcc事务发起服务，发起的调用链中的方法执行称为Try。
+*  在DogTcc中，Tcc事务发起者发起的调用链中的方法执行称为Try。
+5. Tcc的状态
+*  Tcc 发起时，Tcc的状态为 Try 
+*  Tcc 发起节点的try调用结束时，Tcc 发起者根据Try的状态，设置Tcc的状态为 Confirm 或者 Cancel 
+*  Tcc 的Call所在的服务节点，收到Tcc的Confirm或者Cancel状态后，回滚/confirm 本地操作后，并通知消息中间件。Tcc发起者在消息中间件中删除Tcc事务，此时Tcc状态为 Cleared
 ### Tcc事务流程图
 ![](https://raw.githubusercontent.com/wiki/sunpengChina/dog/dogtcc.jpg)
 #### 说明
