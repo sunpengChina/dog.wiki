@@ -8,6 +8,7 @@
 * [DogTcc architecture](https://github.com/sunpengChina/dog/wiki/DogTcc-architecture)
 # Getting Involved
 * [How to use in springCloud?](https://github.com/sunpengChina/dog/wiki/How-to-use)
+* [How to use in Others?](https://github.com/sunpengChina/dog/wiki/Others)
 * [Structure of the code](https://github.com/sunpengChina/dog/wiki/Structure-of-the-code)
 # Performance and Feature
 * [Performance testing](https://github.com/sunpengChina/dog/wiki/Performance-testing)
