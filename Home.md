@@ -7,3 +7,7 @@
 * [DogTcc architecture](https://github.com/sunpengChina/dog/wiki/Getting-Started)
 # Getting Involved
 * [Structure of the code](https://github.com/sunpengChina/dog/wiki/Getting-Started)
+# Performance and Feature
+* [Performance testing](https://github.com/sunpengChina/dog/wiki/Getting-Started)
+* [Feature](https://github.com/sunpengChina/dog/wiki/Getting-Started)
+# About Us
