@@ -7,6 +7,7 @@
 * [DogTcc Concept](https://github.com/sunpengChina/dog/wiki/DogTcc-Concept)
 * [DogTcc architecture](https://github.com/sunpengChina/dog/wiki/DogTcc-architecture)
 # Getting Involved
+* [how to use](https://github.com/sunpengChina/dog/wiki/how-to-use)
 * [Structure of the code](https://github.com/sunpengChina/dog/wiki/Structure-of-the-code)
 # Performance and Feature
 * [Performance testing](https://github.com/sunpengChina/dog/wiki/Performance-testing)
