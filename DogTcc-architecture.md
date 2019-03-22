@@ -1,8 +1,4 @@
 ## DogTcc流程图
-
-
-![](https://raw.githubusercontent.com/wiki/sunpengChina/dog/dogtcc.jpg)
-___
 ### 术语约定
 1.  服务
 *  传统的RPC服务，通过某端口和IP暴露自身的服务。
@@ -13,3 +9,6 @@ ___
 3.  Call
 * 在DogTcc中,Call称为一个回滚单元,为一个需要被回滚的具体方法。
 * 每个子服务可有多个回滚单元，也可以没有。
+### Tcc事务流程图
+![](https://raw.githubusercontent.com/wiki/sunpengChina/dog/dogtcc.jpg)
+___
