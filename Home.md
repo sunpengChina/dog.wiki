@@ -3,7 +3,7 @@
 # Getting Started
 * [Getting Started with DogTcc](https://github.com/sunpengChina/dog/wiki/Getting-Started-with-DogTcc)
 # DogTcc Concept
-* [Tcc concept](https://github.com/sunpengChina/dog/wiki/Getting-Started)
+* [DogTcc Concept](https://github.com/sunpengChina/dog/wiki/DogTcc-Concept)
 * [DogTcc architecture](https://github.com/sunpengChina/dog/wiki/Getting-Started)
 # Getting Involved
 * [Structure of the code](https://github.com/sunpengChina/dog/wiki/Getting-Started)
