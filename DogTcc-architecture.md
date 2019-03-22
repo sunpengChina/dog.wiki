@@ -19,3 +19,5 @@
 ![](https://raw.githubusercontent.com/wiki/sunpengChina/dog/dogtcc.jpg)
 #### 说明
 1. 红色为无TCC时的调用流程，服务A调用服务B和一些其他服务，服务B调用服务C。
+2. 蓝色为Call方法上注入的消息流。
+3. 绿色为Tcc发起者方法上注入的消息流。
