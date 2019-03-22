@@ -43,3 +43,22 @@ ___
         }
     }
 >  org.dog.test.server2修改为自己jar包所在的路径；如果Application在根路径，则只需添加"org.dog"即可
+
+*    TCC调用方标注 @DogTccAnnotation
+___
+    @DogTccAnnotation(name = "chainTcc")
+    public  String chainTcc()throws Exception{
+        client2.tran(new TranD("abc","efg"));
+        client3.tran(new TranD("hig","lmn"));
+        return  "OK";
+    }
+
+
+*   被调用方的本地方法标注 @DogCallAnnotation(Name = "insertMysql",RollbackClass = MysqlServer.class)
+___
+    @DogCallAnnotation(Name = "insertMysql",RollbackClass = MysqlServer.class)
+    public String insertMysql(String value){
+        System.out.println("insertMysql");
+        return  value;
+    }
+>  方法所在类必须为可自动注入的Java Bean,如被标注为@Component
