@@ -9,6 +9,9 @@
 3.  Call
 * 在DogTcc中,Call称为一个回滚单元,为一个需要被回滚的具体方法。
 * 每个子服务可有多个回滚单元，也可以没有。
+4. Try
+*  在DogTcc中，Tcc事务发起服务，发起的调用链中的方法执行称为Try。
 ### Tcc事务流程图
 ![](https://raw.githubusercontent.com/wiki/sunpengChina/dog/dogtcc.jpg)
-___
+#### 说明
+1. 红色为无TCC时的调用流程，服务A调用服务B和一些其他服务，服务B调用服务C。
