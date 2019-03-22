@@ -1,4 +1,4 @@
->DogTcc 是一个高并发，高吞吐量的分布式事务框架
+>DogTcc 是一个高性能的分布式TCC事务框架
 
 # Getting Started
 * [What is DogTcc?](https://github.com/sunpengChina/dog/wiki/What-is-DogTcc)
