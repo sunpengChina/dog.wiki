@@ -7,11 +7,11 @@
 
 * 上图我们可以看到以下几个组件
 
-  事务管理器
+  事务发起方(MainService)
 
-  资源管理器
+  事务管理器(TransactionManager)
 
-  TCC服务器
+  事务服务方(Server)
 
 * 以下几个过程
   
