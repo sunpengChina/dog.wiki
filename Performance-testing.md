@@ -13,7 +13,9 @@
     * 注册中心 和 Server1 Server2 Server3
 
       > 启动参数：-Xms256m -Xmx512m
-
+*   测试用例
+    * 链式调用：Server1 调用 Server2 ,Server3 ; Server2 调用 Server3
+    * 单次调用：Server1 调用 Server3
 *   性能报告
     * 非线程5000次非TCC事务调用：   11325ms
     * 非线程5000次TCC事务单次调用： 34133ms
