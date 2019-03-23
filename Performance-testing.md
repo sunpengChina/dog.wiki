@@ -17,6 +17,8 @@
     * 链式调用：Server1 调用 Server2 ,Server3 ; Server2 调用 Server3
     * 单次调用：Server1 调用 Server3
     * 为了降低业务对框架性能测试的影响，Server2 和 Server3 的业务代码为空。
+    * Server2 中有一个Call单元（有回滚需求的方法）
+    * Server3 中有两个Call单元
 *   性能报告
     * 非线程5000次非TCC事务调用：   11325ms
     * 非线程5000次TCC事务单次调用： 34133ms
