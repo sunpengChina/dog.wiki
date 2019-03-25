@@ -14,10 +14,10 @@
 
       > 启动参数：-Xms256m -Xmx512m
 *   测试用例 [见Server1工程的Server1ApplicationController]
-    * 链式调用：Server1 调用 Server3 ; Server2 调用 Server3 ,以及Server2 有一次本地调用
+    * 链式调用：Server1 调用 Server3 ; Server2 调用 Server3 ;
     * 单次调用：Server1 调用 Server3
     * 为了降低业务对框架性能测试的影响，Server2 和 Server3 的业务代码为空。
-    * Server2 中有一个Call单元
+    * Server2 中有一个Call单元 , Server3 中有两个Call单元。
 
       > Call（有回滚需求的方法）定义请见： https://github.com/sunpengChina/dog/wiki/DogTcc-architecture
     * Server3 中有两个Call单元
