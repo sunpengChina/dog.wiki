@@ -7,6 +7,7 @@
 
      DogTcc实现了幂等操作
 
+     可通过第三方库实现数据库的自动回滚 [将陆续开源数据库自动回滚支持]
 *   DogTcc不是什么
 
     DogTcc不是一个RPC框架，DogTcc不是如SpringCloud和dubbo,但是你可以将DogTcc和RPC框架整合使用，1.0-SNAPSHOT版本已提供SpringCloud
