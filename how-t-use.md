@@ -38,7 +38,6 @@
 
          @DogTccAnnotation()
 
-  > 本地事务方：demo采用基于数据库的回滚，回滚类配置为DbTccHandler
+  > 本地事务方：
 
          @DogCallAnnotation(TccHandlerClass = DbTccHandler.class)
-* 启动服务
