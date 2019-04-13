@@ -1,4 +1,6 @@
 ## Quickstart
+* Demo 源码 
+     > https://github.com/sunpengChina/dogdemo.git  [v1.0 release 版]
 *    准备zookeeper
      >wget https://raw.githubusercontent.com/wiki/sunpengChina/dog/zookeeper-3.4.13.zip
      
@@ -10,34 +12,52 @@
 
      >打开zk客户端     ./zkCli.sh  
 
-     > 在zk 客户端中执行 create /dog "dog"
+     >在zk 客户端中执行 create /dog "dog" ,创建Dogtcc的工作目录
    
-* 下载源码 
-     >https://github.com/sunpengChina/dog.git
+* 添加Dogtcc库
+
+   > 基础库
+
+        <dependency>
+            <groupId>top.dogtcc</groupId>
+            <artifactId>common</artifactId>
+            <version>1.0.1-RELEASE</version>
+        </dependency>
+
+  > spring mongodb 集成库
+
+        <dependency>
+            <groupId>top.dogtcc.database.spring</groupId>
+            <artifactId>mongo</artifactId>
+            <version>1.0.1-RELEASE</version>
+        </dependency>
+
+  > spring spring-boot-starter-data-jpa 集成库
+
+        <dependency>
+            <groupId>top.dogtcc.database.spring</groupId>
+            <artifactId>jpa</artifactId>
+            <version>1.0.1-RELEASE</version>
+        </dependency>
+* 修改Repository
+  > mysql 事务
+  
+      repository 继承 DogJpaRepository<T, ID>
+
+  > monogo 事务
      
-     >进入源码根目录，编译源码 mvn clean install
+     repository 继承 DogMongoRepository<T, ID>
+ 
+* 标注事务
+  > 事务发起方
 
-*  启动服务
-     > 启动springCloud配置中心: cd jar -jar eureka/target/eureka-1.0-SNAPSHOT.jar
-    
-     > 启动服务Server1:jar -jar Server1/target/Server1-1.0-SNAPSHOT.jar
+         @DogTccAnnotation()
 
-     > 启动服务Server2:jar -jar Server2/target/Server2-1.0-SNAPSHOT.jar
+  > 本地事务方：demo采用基于数据库的回滚，回滚类配置为DbTccHandler
 
-     > 启动服务Server3:jar -jar Server3/target/Server3-1.0-SNAPSHOT.jar
+         @DogCallAnnotation(TccHandlerClass = DbTccHandler.class)
+* 启动服务
+ 
 
-*  在浏览器中测试   
-     > http://127.0.0.1:8081/chainTcc                一次链式事务调用，检验你的系统是否正常部署
 
-     > http://127.0.0.1:8081/noTcc5000               5000次无事务调用的时间
-
-     > http://127.0.0.1:8081/singleTcc5000           5000次简单事务单元的时间
-
-     > http://127.0.0.1:8081/chainTcc5000thread       10个线程各500次调用TCC链式事务，调用需要的时间
-
-     > http://127.0.0.1:8081/chainNoTcc5000thread     10个线程各500次调用链式非TCC事务，调用需要的时间
-
-     > http://127.0.0.1:8081/singleTcc5000thread      10个线程各500次调用非链式TCC事务，调用需要的时间
-
-     > http://127.0.0.1:8081/singleNoTcc5000thread     10个线程各500次调用非链式非TCC事务，调用需要的时间
   
