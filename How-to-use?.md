@@ -1,4 +1,4 @@
-   
+## TCC 基本使用
 * 添加Dogtcc库
 
    > 基础库
@@ -8,6 +8,17 @@
             <artifactId>common</artifactId>
             <version>1.0.1-RELEASE</version>
         </dependency>
+
+* 标注事务
+  > 事务发起方
+
+         @DogTccAnnotation()
+
+  > 本地事务方：
+
+         @DogCallAnnotation(TccHandlerClass = DbTccHandler.class)
+## 使用数据库框架
+* 使用Dogtcc自带的数据库框架
 
   > spring mongodb 集成库
 
@@ -32,12 +43,9 @@
   > monogo 事务
      
       repository 继承 DogMongoRepository<T, ID>
+## 高级使用
+
+
  
 * 标注事务
-  > 事务发起方
 
-         @DogTccAnnotation()
-
-  > 本地事务方：
-
-         @DogCallAnnotation(TccHandlerClass = DbTccHandler.class)
