@@ -28,7 +28,8 @@
   > 事务发起方
 
          @DogTccAnnotation()
-         public void someTransaction(){  remoteCall1.insert(...)   remoteCall2.insert(...)  }
+         public void someTransaction(){  remoteCall1.insert(...);   
+            remoteCall2.insert(...)  }
 
   > 被调用方：
 
@@ -97,8 +98,9 @@
          }
 
 ## 高级使用
-
-
+### 如何写回滚逻辑
+   > 
+   
  
 * 标注事务
 
