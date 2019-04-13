@@ -5,8 +5,8 @@
 * [什么是DogTcc  ?](https://github.com/sunpengChina/dog/wiki/What-is-DogTcc)
 * [Quickstart](https://github.com/sunpengChina/dog/wiki/Quickstart)
 * [快速开始](https://github.com/sunpengChina/dog/wiki/Quickstart)
-* [How to use ?](https://github.com/sunpengChina/dog/wiki/how-t-use)
-* [如何使用？](https://github.com/sunpengChina/dog/wiki/how-t-use)
+* [How to use ?](https://github.com/sunpengChina/dog/wiki/How to use)
+* [如何使用？](https://github.com/sunpengChina/dog/wiki/How to use)
 # DogTcc Concept
 * [Traditional Tcc and Design defect](https://github.com/sunpengChina/dog/wiki/DogTcc-Concept)
 * [传统事务和缺陷](https://github.com/sunpengChina/dog/wiki/DogTcc-Concept)
