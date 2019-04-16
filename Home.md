@@ -8,6 +8,7 @@
 * [DogTcc 术语](https://github.com/sunpengChina/dog/wiki/DogTcc-architecture)
 * [架构图](https://github.com/sunpengChina/dog/wiki/DogTcc-liuchengtu)
 # Getting Involved
+* [数据库框架](https://github.com/sunpengChina/dog/wiki/db-architecture)
 # Performance and Feature
 * [性能测试](https://github.com/sunpengChina/dog/wiki/Performance-testing)
 * [功能特性](https://github.com/sunpengChina/dog/wiki/Feature)
