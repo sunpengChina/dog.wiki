@@ -97,11 +97,12 @@
               }
          }
 
-## 回调的使用
+## 高级
+### 回调的使用
 
-* 方法参数的使用
+* 方法参数的使用被 @DogCallAnnotation标注的框架方法，在confirm和cancel回调时，可通过如下方法获取方法参数：
       
-      被 @DogCallAnnotation标注的框架方法，在confirm和cancel回调时，可通过如下方法获取方法参数：
+
       @Override
       public    void cancel(TccContext context, DogTcc tcc, DogCall call) {  
            Object[] args = context.getArgs();
@@ -130,4 +131,26 @@
            Map<Object,Object>  callContextData = context.getContext(); 
        }
 
+* 锁的使用
+  
+   >  调用的时候 [使用时，请将UUID.randomUUID().toString()换成代表锁唯一性的string]
 
+
+       @DogTccAnnotation
+       @DogCallAnnotation(TccHandlerClass = CommonController.class)
+       public String test() throws Exception{
+            TccLock lock = new TccLock(UUID.randomUUID().toString());
+            Set<TccLock> locks = new HashSet<>();
+            locks.add(lock);
+            lock(locks);
+      }
+
+   >  回调的时候
+
+      @Override
+      public void confirm(TccContext context, DogTcc tcc, DogCall call) {
+          super.confirm(context, tcc, call);
+          context.getLockList()
+      }
+
+### 错误通知
