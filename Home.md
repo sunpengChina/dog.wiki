@@ -5,7 +5,7 @@
 * [快速开始](https://github.com/sunpengChina/dog/wiki/Quickstart)
 * [使用说明](https://github.com/sunpengChina/dog/wiki/How-to-use%3F)
 # DogTcc Concept
-* [DogTcc 的系统结构](https://github.com/sunpengChina/dog/wiki/DogTcc-architecture)
+* [DogTcc 术语](https://github.com/sunpengChina/dog/wiki/DogTcc-architecture)
 * [流程图](https://github.com/sunpengChina/dog/wiki/DogTcc-liuchengtu)
 # Getting Involved
 * [如何结合springcloud使用?](https://github.com/sunpengChina/dog/wiki/How-to-use)
