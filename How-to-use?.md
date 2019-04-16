@@ -6,7 +6,7 @@
         <dependency>
             <groupId>top.dogtcc</groupId>
             <artifactId>common</artifactId>
-            <version>1.0.1-RELEASE</version>
+            <version>1.0.2-RELEASE</version>
         </dependency>
 * 被调用方继承TccHandler抽象类，按需重写ITccHandler接口
 
@@ -50,7 +50,7 @@
         <dependency>
             <groupId>top.dogtcc</groupId>
             <artifactId>common</artifactId>
-            <version>1.0.1-RELEASE</version>
+            <version>1.0.2-RELEASE</version>
         </dependency>
 * 使用Dogtcc自带的数据库框架
 
@@ -59,7 +59,7 @@
         <dependency>
             <groupId>top.dogtcc.database.spring</groupId>
             <artifactId>mongo</artifactId>
-            <version>1.0.1-RELEASE</version>
+            <version>1.0.2-RELEASE</version>
         </dependency>
 
   > spring spring-boot-starter-data-jpa 集成库
@@ -67,7 +67,7 @@
         <dependency>
             <groupId>top.dogtcc.database.spring</groupId>
             <artifactId>jpa</artifactId>
-            <version>1.0.1-RELEASE</version>
+            <version>1.0.2-RELEASE</version>
         </dependency>
 * 修改Repository
   > mysql 事务
@@ -98,9 +98,36 @@
          }
 
 ## 高级使用
-### 如何写回滚逻辑
-   > 
+
+* 方法参数的使用
+      
+      被 @DogCallAnnotation标注的框架方法，在confirm和cancel回调时，可通过如下方法获取方法参数：
+      @Override
+      public    void cancel(TccContext context, DogTcc tcc, DogCall call) {  
+           Object[] args = context.getArgs();
+      }
+
    
  
-* 标注事务
+* 调用上下文的使用，有些时候，需要将某些数据绑定到调用方法上，方便调用方法在回调(confirm和cancel)时读取，可以通过下面方法实现
+       
+   > 存入
+
+       @DogTccAnnotation
+       @DogCallAnnotation(TccHandlerClass = xxxxxx.class)
+       public String test() throws Exception{
+           Map<Object,Object> callContextData = new HashMap<>();
+           callContextData.put(xx,xxx);
+           putDatas(callContextData);
+       }
+
+
+   > 获取
+
+       @Override
+       public void confirm(TccContext context, DogTcc tcc, DogCall call) {
+           super.confirm(context, tcc, call);
+           Map<Object,Object>  callContextData = context.getContext(); 
+       }
+
 
