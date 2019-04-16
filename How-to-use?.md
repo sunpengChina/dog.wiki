@@ -179,3 +179,15 @@
              return  new AbstractErrorLog() {};
           }
       }
+
+### 数据组件的掉线恢复
+
+   > 重写 IbufferData 接口，并配置为bean
+
+     public interface IDataBuffer {
+          void buffData(TccLock lock, Object object);
+          Object getData(TccLock lock);
+          void clearData(TccLock lock);
+     }
+
+  > 默认实现中，未将buff数据写盘，只是简单的写入，如果需要实现宕机后的恢复，需要用户实现buff数据写盘
