@@ -154,3 +154,28 @@
       }
 
 ### 错误通知
+
+   > 实现IErrorLog接口，并配置为bean
+
+      public interface IErrorLog {
+            void  confirmError(DogTcc dogTran, DogCall call, TccContext context);
+            void  cancelError(DogTcc dogTran, DogCall call, TccContext context);
+     }
+  
+   > 默认实现:通过ApplicationAutoConfig 文件注入IErrorLog 的实现Bean
+
+       public abstract class AbstractErrorLog implements ErrorLogMXBean, IErrorLog { ... }
+
+ ---
+       @Configuration
+       @EnableAspectJAutoProxy
+       @PropertySource(value = {"classpath:application.properties"})
+       @ConfigurationProperties(prefix = "dog.application")
+       public class ApplicationAutoConfig {       
+
+          @Bean
+          @ConditionalOnMissingBean(IErrorLog.class)
+          public IErrorLog errorLog(){
+             return  new AbstractErrorLog() {};
+          }
+      }
