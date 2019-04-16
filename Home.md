@@ -3,7 +3,7 @@
 # Getting Started
 * [什么是DogTcc  ?](https://github.com/sunpengChina/dog/wiki/What-is-DogTcc)
 * [快速开始](https://github.com/sunpengChina/dog/wiki/Quickstart)
-* [如何使用？](https://github.com/sunpengChina/dog/wiki/How-to-use%3F)
+* [使用说明](https://github.com/sunpengChina/dog/wiki/How-to-use%3F)
 # DogTcc Concept
 * [传统事务和缺陷](https://github.com/sunpengChina/dog/wiki/DogTcc-Concept)
 * [DogTcc 的系统结构](https://github.com/sunpengChina/dog/wiki/DogTcc-architecture)
