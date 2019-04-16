@@ -14,11 +14,4 @@
 5. Tcc的状态
 *  Tcc 发起时，Tcc的状态为 Try 
 *  Tcc 发起节点的try调用结束时，Tcc 发起者根据Try的状态，设置Tcc的状态为 Confirm 或者 Cancel 
-*  Tcc 的Call所在的服务节点，收到Tcc的Confirm或者Cancel状态后，回滚/confirm 本地操作后，并通知消息中间件。Tcc发起者在消息中间件中删除Tcc事务，此时Tcc状态为 Cleared
-### Tcc事务流程图
-![](https://raw.githubusercontent.com/wiki/sunpengChina/dog/dogtcc.jpg)
-#### 说明
-*    红色为无TCC时的调用流程，服务A调用服务B和一些其他服务，服务B调用服务C。
-*    蓝色为Call方法上注入的消息流，负责监控Try的执行结果进行确认和回滚，结束后通知消息中间件确认和回滚结束。
-*    绿色为Tcc发起者方法上注入的消息流，负责在调用链结束后向中间件发送try结果，结果由Call方法监控。并监控所有Call的确认和回滚后负责清理Tcc消息。
-*    紫色为历史记录接口和失败通知接口。
+*  Tcc 的Call所在的服务节点，收到Tcc的Confirm或者Cancel状态后，回滚/confirm 本地操作后，并通知消息中间件。Tcc发起者在消息中间件中删
