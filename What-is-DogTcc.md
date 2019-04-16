@@ -1,13 +1,11 @@
 ## What is DogTcc ?
 *    DogTcc是什么 
 
+     DogTcc是一个兼容各类数据库框架和分布式协议的TCC框架。
+
      DogTcc是一个基于注解的高性能分布式事务TCC框架。单事务损耗可达到2ms/事务，支持链式调用，损耗线性增长。
 
-     DogTcc实现了分布式环境下的可重入锁。
-
-     DogTcc实现了幂等操作。
-
-     DogTcc的dbcore库实现了基于各类数据库框架的TCC。
+     DogTcc实现了分布式环境下的可重入锁和幂等操作。
 
 *   DogTcc不是什么
 
