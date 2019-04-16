@@ -8,9 +8,6 @@
 * [DogTcc 术语](https://github.com/sunpengChina/dog/wiki/DogTcc-architecture)
 * [流程图](https://github.com/sunpengChina/dog/wiki/DogTcc-liuchengtu)
 # Getting Involved
-* [如何结合springcloud使用?](https://github.com/sunpengChina/dog/wiki/How-to-use)
-* [如何结合其他传输协议?](https://github.com/sunpengChina/dog/wiki/Others)
-* [代码结构](https://github.com/sunpengChina/dog/wiki/Structure-of-the-code)
 # Performance and Feature
 * [性能测试](https://github.com/sunpengChina/dog/wiki/Performance-testing)
 * [功能特性](https://github.com/sunpengChina/dog/wiki/Feature)
