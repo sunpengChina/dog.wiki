@@ -1,7 +1,9 @@
 ### 流程图
-### Tcc事务流程图
+
+### Tcc事务调用流程图
 ![](https://raw.githubusercontent.com/wiki/sunpengChina/dog/dogtcc1.jpg)
-### Tcc事务流程图
+
+### Tcc事务传递流程图
 ![](https://raw.githubusercontent.com/wiki/sunpengChina/dog/dogtcc.jpg)
 #### 说明
 *    红色为无TCC时的调用流程，服务A调用服务B和一些其他服务，服务B调用服务C。
