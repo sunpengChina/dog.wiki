@@ -1,5 +1,4 @@
-### 流程图
-
+除Tcc事务，此时Tcc状态为 Cleared
 ### Tcc事务流程图
 ![](https://raw.githubusercontent.com/wiki/sunpengChina/dog/dogtcc.jpg)
 #### 说明
