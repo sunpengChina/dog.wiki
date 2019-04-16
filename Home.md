@@ -6,7 +6,7 @@
 * [使用说明](https://github.com/sunpengChina/dog/wiki/howtouse)
 # DogTcc Concept
 * [DogTcc 术语](https://github.com/sunpengChina/dog/wiki/DogTcc-architecture)
-* [流程图](https://github.com/sunpengChina/dog/wiki/DogTcc-liuchengtu)
+* [架构图](https://github.com/sunpengChina/dog/wiki/DogTcc-liuchengtu)
 # Getting Involved
 # Performance and Feature
 * [性能测试](https://github.com/sunpengChina/dog/wiki/Performance-testing)
